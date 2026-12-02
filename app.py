@@ -7,7 +7,7 @@ st.caption("created by vimal")
 
 role = st.selectbox("Job Role",["Python Developer","Java Developer","Data Analyst","Full Stack Developer"])
 
-key =st.secrets("Groq_Api")
+key =st.secrets["Groq_Api"]
 client = Groq(api_key = key)
 
 prompt = "Generate 5 Interview questions for the Role of " +role
