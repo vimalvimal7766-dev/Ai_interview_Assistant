@@ -1,9 +1,9 @@
 import streamlit as st
 from groq import Groq
 
-st.set_page_config(page_title = "AI_Assistant")
-st.title("AI ASSISTASNT")
-st.caption("Created by Aadhithya K")
+st.set_page_config(page_title = "Aphrodite_Ai")
+st.title("Aphrodite_Ai")
+st.caption("Created by vimal")
 
 role = st.selectbox("Job Role",["Python Developer","Java Developer","Data Analyst","Full Stack Developer"])
 
